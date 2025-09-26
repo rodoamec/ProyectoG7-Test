@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif; /* Define la fuente general de todo el sitio como Arial, con respaldo sans-serif */
+}
+ 
+h1, h2 {
+    color: #333; /* Aplica un color gris oscuro (#333) a los títulos h1 y h2 */
+}
+ 
+form {
+    margin-top: 20px; /* Agrega un espacio inferior de 20 píxeles debajo de los formularios */
+}
+ 
+.form-block {
+    display: block; /* Hace que los campos se comporten como bloques, ocupando toda el ancho disponible */
+    padding: 8px; /* Agrega un relleno interno de 8 píxeles para dar espacio al contenido */
+}
+ 
+button {
+    margin: 10px 0; /* Define el espacio interno del botón (vertical 10px, horizontal 0) */
+    background-color: #5cb85c; /* Color de fondo verde */
+    color: white; /* Texto del botón en blanco */
+    border: none; /* Elimina el borde por defecto */
+    cursor: pointer; /* Cambia el cursor a una mano al pasar sobre el botón */
+}
+ 
+button:hover {
+    background-color: #4cae4c; /* Al pasar el mouse, cambia a un tono de verde más oscuro */
+}
+ul {
+  list-style: none; /* Elimina los puntos de las listas (estilo por defecto) */
+  padding: 0;        /* Elimina el relleno interno de la lista */
+}
+ 
+li {
+  padding: 8px;      /* Agrega espacio interno dentro de cada elemento de la lista */
+  background-color: #f8f8f8; /* Fondo gris muy claro */
+  margin-bottom: 4px; /* Espacio inferior entre elementos de la lista */
+  border: 1px solid #ccc; /* Borde gris claro alrededor de cada elemento */
+}

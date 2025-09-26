@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Crear Usuario</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <h1>Crear nuevo usuario</h1>
+
+    <form action="/crear" method="POST">
+        <label for="username">Usuario:</label>
+        <input type="text" name="username" required>
+
+        <label for="password">Contraseña:</label>
+        <input type="password" name="password" required>
+
+        <label for="role">Rol:</label>
+        <select name="role" required>
+            <option value="admin">Administrador</option>
+            <option value="user">Usuario</option>
+        </select>
+
+        <button type="submit">Crear</button>
+    </form>
+
+    <a href="/menuAdmin">Volver al menú</a>
+</body>
+</html>

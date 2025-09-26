@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio de sesión</title>
+</head>
+<body>
+    <h1>Bienvenido, Rodolfo</h1>
+    <form action="/login" method="POST">
+        <input type="text" name="username" placeholder="Usuario" required>
+        <input type="password" name="password" placeholder="Contraseña" required>
+        <select name="role" required>
+            <option value="admin">Administrador</option>
+            <option value="user">Usuario</option>
+        </select>
+        <button type="submit">Ingresar</button>
+    </form>
+</body>
+</html>

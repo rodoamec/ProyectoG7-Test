@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Menú Administrador</title>
+    <link rel="stylesheet" href="/styles.css"> <!-- Asegúrate que este archivo exista en /public -->
+</head>
+<body>
+    <header>
+        <h1>Bienvenido, <%= usuario %></h1>
+        <nav>
+            <ul>
+                <li><a href="/crear">Crear usuario</a></li>
+                <li><a href="/listar">Listar usuarios</a></li>
+                <li><a href="/logout">Cerrar sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Panel de administración</h2>
+            <p>Desde aquí puedes gestionar usuarios, revisar registros y acceder a funciones administrativas.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>ProyectoG7 — Panel administrador</p>
+    </footer>
+</body>
+</html>
